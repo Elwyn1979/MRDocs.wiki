@@ -13,10 +13,7 @@ Add these Smart Groups to your Jamf Dashboard: Nudge Deferrals (macOS Name) & Nu
 </p
 
 Before you start a new update release process, check how many deferrals you have left!
-Ideally, the smart group Nudge Deferrals (macOS Name) numbers should be 0. When a new update is released, anyone in this group will still have used deferrals. 
-
-
-As the process gets the local username, some people might be logged in as root, which will cause the policy to fail. Check the policy and FLUSH ALL ERRORS to reduce the numbers.
+Ideally, the smart group Nudge Deferrals (macOS Name) numbers should be 0. When a new update is released, anyone in this group will still have used deferrals. As the process gets the local username, some people might be logged in as root, which will cause the policy to fail. Check the policy and FLUSH ALL ERRORS to reduce the numbers.
 
 * We must now set the deferral reset and name the smart group to match the version.
 * Login to Jamf > Computers > Smart groups > Nudge - macOS version 13.4.1 (latest version)
