@@ -49,7 +49,7 @@ Ideally, the smart group Nudge Deferrals (macOS Name) numbers should be 0. When 
   <img src="https://github.com/Elwyn1979/MRDocs/blob/main/Wiki_images/Nudge/Nudge-Jamf config profile configuration.png"/>
 </p
 <br />
-* Save and choose Distribute to All 
+* Save and choose Distribute to All <br />
 <br />
 <p align="center">
   <img src="https://github.com/Elwyn1979/MRDocs/blob/main/Wiki_images/Nudge/Nudge-JAMF Distribute to all.png"/>
