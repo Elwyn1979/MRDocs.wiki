@@ -14,14 +14,13 @@ Add these Smart Groups to your Jamf Dashboard: Nudge Deferrals (macOS Name) & Nu
 
 Before you start a new update release process, check how many deferrals you have left!
 Ideally, the smart group Nudge Deferrals (macOS Name) numbers should be 0. When a new update is released, anyone in this group will still have used deferrals. As the process gets the local username, some people might be logged in as root, which will cause the policy to fail. Check the policy and FLUSH ALL ERRORS to reduce the numbers.
-<p
-</p
+
 
 * We must now set the deferral reset and name the smart group to match the version.
 * Login to Jamf > Computers > Smart groups > Nudge - macOS version 13.4.1 (latest version)
 * Set > CRITERIA > Operating System Version > OPERATOR > is > VALUE > 13.4.1  (latest version)
-<p
-</p
+<br />
+
 
 
 <p align="center">
@@ -31,26 +30,27 @@ Ideally, the smart group Nudge Deferrals (macOS Name) numbers should be 0. When 
 * Login to Jamf > Computers > Policies > Nudge - Deferral reset
 * Select the Logs icon in the bottom right
 * Now Flush All
-
+<br />
 * Login to Jamf > Computers > Configuration profiles > Nudge - macOS configuration
-* Select > Application & Custom Settings > External Applications
-
+* Select > Application & Custom Settings > External Applications<br />
+<br />
 <p align="center">
   <img src="https://github.com/Elwyn1979/MRDocs/blob/main/Wiki_images/Nudge/Nudge-JAMF configuration profile.png"/>
 </p
-
+<br />
 * Within the payload, find the subhead > osVersionRequirements
 * Change > requiredMinimumOSVersion > 13.4.1 (latest version)
-* Change > requiredInstallationDate > 2023-07-07T16:00:00 (should always be on Friday)
+* Change > requiredInstallationDate > 2023-07-07T16:00:00 (should always be on Friday)<br />
 
-
+<br />
 
 
 <p align="center">
   <img src="https://github.com/Elwyn1979/MRDocs/blob/main/Wiki_images/Nudge/Nudge-Jamf config profile configuration.png"/>
 </p
-
+<br />
 * Save and choose Distribute to All 
+<br />
 <p align="center">
   <img src="https://github.com/Elwyn1979/MRDocs/blob/main/Wiki_images/Nudge/Nudge-JAMF Distribute to all.png"/>
 </p
