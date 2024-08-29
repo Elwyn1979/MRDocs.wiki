@@ -48,8 +48,9 @@ As the process gets the local username, some people might be logged in as root, 
   <img src="https://github.com/Elwyn1979/MRDocs/blob/main/Wiki_images/Nudge/Nudge-Jamf config profile configuration.png"/>
 </p
 
-* Save and choose Distribute to All (<br>)
-
+* Save and choose Distribute to All 
+\
+\
 <p align="center">
   <img src="https://github.com/Elwyn1979/MRDocs/blob/main/Wiki_images/Nudge/Nudge-JAMF Distribute to all.png"/>
 </p
