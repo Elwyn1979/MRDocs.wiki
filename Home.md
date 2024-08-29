@@ -6,7 +6,7 @@ eNudge is a [multi-linguistic](https://github.com/macadmins/nudge#localization) 
 
 Before you start a new update release process check how many deferrals you have left!
 
-Add these Smart Groups to your Jamf Dashboard: Nudge Deferrals (macOS Name) & Nudge deferral reset - (macOS Name version)
+Add these Smart Groups to your Jamf Dashboard: Nudge Deferrals (macOS Name) & Nudge deferral reset - (version macOS Name )
 Ideally the numbers in the smart group should be low if not 0. Anyone in this group when a new update is release will still have deferrals remaining. 
 
 As the process gets the local username and some people might be logged in as root this will cause the policy to fail. Check the policy and FLUSH ALL ERRORS reduce the numbers.
