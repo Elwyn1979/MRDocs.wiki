@@ -70,3 +70,6 @@ Version History: https://en.wikipedia.org/wiki/MacOS_version_history
 
 ### User has hit the deadline and needs to do some critical work.
 * Exclude the user from the Nudge configuration profile.
+
+### Update is not downloading from System settings
+* This is a new apple bug caused by the configuration profile. Exclude the user from the configuration profile and then remove the exclusion.
