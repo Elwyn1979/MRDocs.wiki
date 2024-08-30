@@ -58,3 +58,15 @@ We must now set the deferral reset and name the smart group to match the version
 
 
 Version History: https://en.wikipedia.org/wiki/MacOS_version_history
+
+
+# Troubleshooting
+### Can’t quit the deadline window and button unresponsive 
+* On the trackpad swipe 3 fingers up to move to a new desktop. Open activity monitor and force quit Nudge. Go to system settings and install the update.
+
+### Manually clear the deferrals
+* Open terminal and type this command 
+* defaults delete ~/Library/Preferences/com.github.macadmins.Nudge.plist
+
+### User has hit the deadline and needs to do some critical work.
+* Exclude the user from the Nudge configuration profile.
