@@ -14,27 +14,28 @@
 </p
 Click Done.
 Your server token has been renewed, and you will see a new expiration date displayed for your server token.
+
 Generating a New Public Key When Renewing an Automated Device Enrollment Server Token
 
 Typically, you can renew your Automated Device Enrollment server token without downloading a new public key (.pem). If you need Jamf Now to generate a new public key, you must upload it to either Apple Business Manager or Apple School Manager before downloading your server token. Jamf Now only recognizes a server token associated with the most recently downloaded token key.
 
-Log in to Jamf Now.
-Click Auto-Enrollment.
-Click Renew.
-Click the Need a public key pop-up menu.
-Click Generate a new public key.
-Click the MDM-Token-Public-Key.pem button to download the new public key.
-Log in to Apple Business Manager or Apple School Manager.
-Click your account name > Preferences > MDM Server Assignment.
-Under Your MDM Servers, click your existing Jamf Now MDM server.
-Click Edit.
-Under MDM Server Settings, click the Upload New button.
-Select the public key file (.pem) you downloaded in step four.
-Click Done.
-Click Download MDM Server Token.
-The server token file extension is .p7m.
+* Log in to Jamf Now.
+* Click Auto-Enrollment.
+* Click Renew.
+* Click the Need a public key pop-up menu.
+* Click Generate a new public key.
+* Click the MDM-Token-Public-Key.pem button to download the new public key.
+* Log in to Apple Business Manager or Apple School Manager.
+* Click your account name > Preferences > MDM Server Assignment.
+* Under Your MDM Servers, click your existing Jamf Now MDM server.
+* Click Edit.
+* Under MDM Server Settings, click the Upload New button.
+* Select the public key file (.pem) you downloaded in step four.
+* Click Done.
+* Click Download MDM Server Token.
+* The server token file extension is .p7m.
 
-Return to Jamf Now and click Next.
-Drag and drop or click browse to upload your server token (.p7m).
-Click Done.
+* Return to Jamf Now and click Next.
+* Drag and drop or click browse to upload your server token (.p7m).
+* Click Done.
 If you are unable to renew the Automated Device Enrollment server token, contact Jamf Now Support at support@jamfnow.com.
