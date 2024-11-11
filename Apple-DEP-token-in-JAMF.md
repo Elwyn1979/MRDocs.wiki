@@ -1,3 +1,13 @@
+# Create an Automated Device Enrollment instance
+
+* In Jamf Pro, click Settings in the sidebar  
+* Click Automated Device Enrollment in the Global section 
+* Click New 
+* Enter a display name 
+* Click Upload Server Token File and select the downloaded server token file (.p7m) 
+* Click Save 
+ 
+
 # Renewing an Automated Device Enrollment Server Token
 
 * Log in to Jamf Now.
