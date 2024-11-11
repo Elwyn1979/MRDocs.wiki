@@ -16,8 +16,7 @@
 </p
 Click Done.
 Your server token has been renewed, and you will see a new expiration date displayed for your server token.
-
-# # Generating a New Public Key When Renewing an Automated Device Enrollment Server Token
+# Generating a New Public Key When Renewing an Automated Device Enrollment Server Token
 
 Typically, you can renew your Automated Device Enrollment server token without downloading a new public key (.pem). If you need Jamf Now to generate a new public key, you must upload it to either Apple Business Manager or Apple School Manager before downloading your server token. Jamf Now only recognizes a server token associated with the most recently downloaded token key.
 
