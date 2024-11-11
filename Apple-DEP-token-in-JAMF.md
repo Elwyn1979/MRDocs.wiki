@@ -14,6 +14,8 @@
 <p align="center">
   <img src="https://github.com/Elwyn1979/MRDocs/blob/main/Wiki_images/Apple/UploadServerToken.png"/>
 </p
+
+
 Click Done.
 Your server token has been renewed, and you will see a new expiration date displayed for your server token.
 
