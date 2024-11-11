@@ -16,7 +16,7 @@
 </p
 
 
-Click Done.
+* Click Done.
 Your server token has been renewed, and you will see a new expiration date displayed for your server token.
 
 # Generating a New Public Key When Renewing an Automated Device Enrollment Server Token
