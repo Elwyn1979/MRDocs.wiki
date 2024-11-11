@@ -1,14 +1,14 @@
-Log in to Jamf Now.
-Click Auto-Enrollment.
-Click Renew.
-Click Open Apple Business Manager or Open Apple School Manager.
-In Apple Business Manager or Apple School Manager:
-Click your account name in the lower-left corner, and then select "Preferences" from the pop-up menu.
-Select your server name listed under Your MDM Servers.
-Click Download MDM Server Token.
-Click Download MDM Server Token on the pop-up window and save to your computer.
-Navigate back to Jamf Now and click Next until you reach "Upload Server Token".
-Drag and drop the downloaded token, or click browse to select the new token from your directory.
+* Log in to Jamf Now.
+* Click Auto-Enrollment.
+* Click Renew.
+* Click Open Apple Business Manager or Open Apple School Manager.
+* In Apple Business Manager or Apple School Manager:
+* Click your account name in the lower-left corner, and then select "Preferences" from the pop-up menu.
+* Select your server name listed under Your MDM Servers.
+* Click Download MDM Server Token.
+* Click Download MDM Server Token on the pop-up window and save to your computer.
+* Navigate back to Jamf Now and click Next until you reach "Upload Server Token".
+* Drag and drop the downloaded token, or click browse to select the new token from your directory.
 <p align="center">
   <img src="https://github.com/Elwyn1979/MRDocs/blob/main/Wiki_images/Apple/UploadServerToken.png"/>
 </p
